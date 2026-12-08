@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Theme tokens ---------- */
+:root {
+  --page: #f7f8fa;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --ink: #172337;
+  --muted: #5d6b82; /* brief's #64748B, darkened slightly to pass WCAG AA on --page */
+  --brand: #183b5b;
+  --gold: #b9975b;
+  --gold-ink: #7a5f2e; /* gold that is readable as small text */
+  --line: #e5e7eb;
+  --line-strong: #cfd5de;
+  --action: #183b5b;
+  --action-hover: #245b8f;
+  --on-action: #ffffff;
+  --feature: #101c2c;
+  --grid: rgb(36 91 143 / 0.12);
+  --shadow-card: 0 14px 34px -22px rgb(16 28 44 / 0.35);
+  --shadow-portrait: 0 30px 60px -30px rgb(16 28 44 / 0.55);
+  color-scheme: light;
+}
+
+.dark {
+  --page: #0b1220;
+  --surface: #111c2e;
+  --raised: #17243a;
+  --ink: #f1f5f9;
+  --muted: #a6b3c5;
+  --brand: #6ea8d7;
+  --gold: #d4b477;
+  --gold-ink: #d4b477;
+  --line: #26354a;
+  --line-strong: #364a66;
+  --action: #6ea8d7;
+  --action-hover: #8dbde3;
+  --on-action: #0b1220;
+  --feature: #101c2f;
+  --grid: rgb(110 168 215 / 0.13);
+  --shadow-card: 0 16px 36px -20px rgb(0 0 0 / 0.75);
+  --shadow-portrait: 0 30px 70px -28px rgb(0 0 0 / 0.9);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-gold: var(--gold);
+  --color-gold-ink: var(--gold-ink);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-action: var(--action);
+  --color-action-hover: var(--action-hover);
+  --color-on-action: var(--on-action);
+  --color-feature: var(--feature);
+  --shadow-card: var(--shadow-card);
+  --shadow-portrait: var(--shadow-portrait);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+/* ---------- Typography per script ---------- */
+:root:lang(en) {
+  --font-body: var(--font-manrope), system-ui, sans-serif;
+  --font-heading: var(--font-newsreader), Georgia, serif;
+}
+:root:lang(ar) {
+  --font-body: var(--font-plex-arabic), var(--font-manrope), Tahoma, sans-serif;
+  --font-heading: var(--font-plex-arabic), var(--font-manrope), Tahoma, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    line-height: 1.7;
+  }
+  html:lang(ar) body {
+    line-height: 1.85;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  .font-display {
+    line-height: 1.2;
+    letter-spacing: -0.012em;
+  }
+  /* Arabic is a joined script: never letter-space it, and give it more leading. */
+  :lang(ar) .font-display {
+    line-height: 1.45;
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--gold);
+    color: #101c2c;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 40rem) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+  .section {
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+  .control {
+    display: inline-flex;
+    height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line);
+    border-radius: 0.125rem;
+    color: var(--ink);
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .control:hover {
+    border-color: var(--gold);
+    color: var(--brand);
+  }
+  .hero-title {
+    font-size: clamp(2.5rem, 5.2vw, 4.15rem);
+    line-height: 1.08;
+  }
+  .editorial-title {
+    font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+    line-height: 1.15;
+  }
+  :lang(ar) .hero-title {
+    font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+    line-height: 1.38;
+  }
+  :lang(ar) .editorial-title {
+    font-size: clamp(2.1rem, 4.6vw, 3.75rem);
+    line-height: 1.45;
+  }
+  .badge:lang(en) {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+  }
+  .quote {
+    line-height: 1.45;
+  }
+  .blueprint {
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 2.5rem 2.5rem;
+    mask-image: radial-gradient(closest-side, #000 55%, transparent);
+  }
+}
+
+.theme-transition,
+.theme-transition * {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

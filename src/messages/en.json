@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "title": "Ahmed Shawky | Regional Manager, Sales & Business Development",
+    "description": "Executive portfolio of Ahmed Shawky: 17+ years of experience in sales management, distributor network development, key accounts and regional operations in Egypt.",
+    "siteName": "Ahmed Shawky"
+  },
+  "person": {
+    "name": "Ahmed Shawky",
+    "role": "Regional Manager",
+    "headline": "Regional Manager | Sales & Distribution Management | Business Development",
+    "company": "Al Khair Import & Export",
+    "location": "Egypt"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "expertise": "Expertise",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "controls": {
+    "mainNavigation": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Change theme",
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode",
+    "linkedin": "LinkedIn",
+    "newTab": "(opens in a new tab)",
+    "skip": "Skip to content",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "hero": {
+    "badge": "Regional Manager",
+    "title": "Driving Business Growth Through Strategic Sales Leadership.",
+    "intro": "A results-driven commercial leader with extensive experience in sales management, distributor network development, key account management and regional sales operations.",
+    "explore": "Explore My Experience",
+    "contact": "Contact Me",
+    "portraitAlt": "Portrait of Ahmed Shawky in a dark business suit"
+  },
+  "stats": {
+    "years": "Years of Experience",
+    "positions": "Leadership & Management Positions",
+    "stages": "Major Career Progression Stages",
+    "note": "Career-summary indicators, not audited business performance figures."
+  },
+  "about": {
+    "title": "Professional Profile",
+    "quote": "“Success in business comes from strong relationships, strategic thinking, and consistent execution.”",
+    "lead": "My career began in legal practice and progressed into sales and commercial management, from the field to regional leadership.",
+    "body": "Working directly with retail and large customers built a practical understanding of the market. That grounding now informs how I lead sales teams, develop distributors and manage strategic accounts.",
+    "highlights": {
+      "legalToCommercial": "Career progression from legal practice to sales and commercial management",
+      "fieldSales": "Extensive field sales experience",
+      "teamLeadership": "Sales team leadership",
+      "distributors": "Distributor network development",
+      "keyAccounts": "Strategic key account management",
+      "regional": "Regional business operations",
+      "market": "Market expansion and customer relationship management"
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "lead": "From legal practice to field sales to regional leadership. Select a role to see its responsibilities.",
+    "progression": "Career progression stages",
+    "present": "Present",
+    "companyPending": "Company details to be updated",
+    "detailsPending": "Role details to be added.",
+    "stages": {
+      "legal": "Legal practice",
+      "fieldSales": "Field sales",
+      "leadership": "Sales leadership & management"
+    },
+    "companies": {
+      "alKhair": "Al Khair Import & Export",
+      "aymanEffendi": "Ayman Effendi Import & Distribution"
+    },
+    "positions": {
+      "regionalManager": {
+        "title": "Regional Manager",
+        "responsibilities": [
+          "Lead regional sales operations and commercial activities",
+          "Develop and execute regional sales strategies",
+          "Drive business growth and market expansion",
+          "Build and maintain strong relationships with distributors and key customers",
+          "Monitor sales performance and work toward achieving business objectives",
+          "Support sales team development and operational efficiency"
+        ]
+      },
+      "deltaDistributors": {
+        "title": "Delta Distributors Sector Manager",
+        "responsibilities": [
+          "Managed distributor sales operations across the Delta region",
+          "Developed and maintained distributor relationships",
+          "Worked on expanding market coverage and distribution channels",
+          "Monitored sales performance and business targets",
+          "Identified opportunities to improve distribution efficiency and market penetration"
+        ]
+      },
+      "keyAccounts": {
+        "title": "Key Accounts Sector Manager",
+        "responsibilities": [
+          "Managed strategic relationships with major customers",
+          "Developed key account sales strategies",
+          "Negotiated commercial agreements and business opportunities",
+          "Monitored account performance and customer satisfaction",
+          "Worked on strengthening long-term business partnerships"
+        ]
+      },
+      "salesSupervisor": {
+        "title": "Sales Supervisor",
+        "responsibilities": [
+          "Supervised daily sales operations and field sales activities",
+          "Led and supported sales representatives",
+          "Monitored individual and team sales performance",
+          "Implemented sales plans and monitored target achievement",
+          "Developed customer relationships and improved market coverage"
+        ]
+      },
+      "largeSales": {
+        "title": "Large Sales Representative",
+        "responsibilities": [
+          "Managed sales activities and customer relationships within assigned accounts",
+          "Developed customer portfolios and identified sales opportunities",
+          "Worked toward achieving sales targets and expanding market coverage"
+        ]
+      },
+      "retailSales": {
+        "title": "Retail Sales Representative",
+        "responsibilities": [
+          "Managed retail customer relationships and daily sales activities",
+          "Promoted products and developed customer accounts",
+          "Supported product distribution and market coverage",
+          "Worked toward achieving assigned sales targets"
+        ]
+      },
+      "freelanceLawyer": {
+        "title": "Freelance Lawyer",
+        "responsibilities": [
+          "Provided legal consultation and representation",
+          "Prepared legal documents and handled legal procedures",
+          "Developed negotiation, communication, and analytical skills"
+        ]
+      }
+    }
+  },
+  "expertise": {
+    "title": "Areas of Expertise",
+    "lead": "Capabilities spanning sales, distribution and commercial leadership.",
+    "items": {
+      "regionalSales": "Regional Sales Management",
+      "distribution": "Distribution Management",
+      "keyAccount": "Key Account Management",
+      "businessDevelopment": "Business Development",
+      "strategy": "Sales Strategy & Planning",
+      "distributorNetwork": "Distributor Network Development",
+      "teamLeadership": "Team Leadership",
+      "marketExpansion": "Market Expansion",
+      "crm": "Customer Relationship Management",
+      "negotiation": "Commercial Negotiation",
+      "salesOperations": "Sales Operations",
+      "performance": "Performance Management"
+    }
+  },
+  "education": {
+    "title": "Education",
+    "degree": "Bachelor of Laws (LL.B.)",
+    "faculty": "Faculty of Law",
+    "graduation": "Graduation Year: {year}",
+    "skillsTitle": "Transferable skills",
+    "skills": {
+      "analytical": "Analytical Thinking",
+      "negotiation": "Negotiation",
+      "communication": "Communication",
+      "problemSolving": "Problem Solving"
+    }
+  },
+  "philosophy": {
+    "title": "Leadership Is About Building People, Relationships, and Sustainable Growth.",
+    "statement": "Good leadership turns a plan into daily practice. It develops the team, keeps execution disciplined and treats every distributor and customer relationship as a long-term commitment.",
+    "pillars": {
+      "leadership": {
+        "title": "Leadership",
+        "text": "Set a clear direction and lead by example."
+      },
+      "execution": {
+        "title": "Execution",
+        "text": "Follow plans through with consistency and accountability."
+      },
+      "teamwork": {
+        "title": "Teamwork",
+        "text": "Build trust so people grow and succeed together."
+      },
+      "development": {
+        "title": "Long-term growth",
+        "text": "Develop business that lasts beyond the next target."
+      }
+    }
+  },
+  "contact": {
+    "title": "Let’s Talk Business",
+    "lead": "For professional opportunities, partnerships or business discussions, get in touch.",
+    "cta": "Start a Conversation",
+    "viewLinkedin": "View LinkedIn Profile",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "pending": "To be added",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "backToTop": "Back to top",
+    "rights": "All rights reserved."
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "This page didn’t load",
+    "errorText": "Something went wrong while displaying the page. Try loading it again.",
+    "retry": "Try again",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The address may be mistyped, or the page has moved.",
+    "home": "Return to the home page"
+  }
+}
